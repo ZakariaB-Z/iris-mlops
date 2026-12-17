@@ -23,9 +23,9 @@ def train():
     mlflow.set_experiment("Iris-MLOps")
 
     models = {
-        "LogisticRegression": LogisticRegression(max_iter=1000),
+        "LogisticRegression": LogisticRegression(max_iter=1200),
         "RandomForest": RandomForestClassifier(
-            n_estimators=100,
+            n_estimators=150,
             random_state=42,
         ),
     }

@@ -7,4 +7,4 @@ scrape_configs:
     metrics_path: /metrics
     static_configs:
       - targets:
-          - "VOTRE-HOTE-AZURE.azurewebsites.net"
+          - "iris-mlops-blibil-c8hja2ewh9hzcgg7.spaincentral-01.azurewebsites.net"
